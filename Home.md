@@ -1,2 +1,16 @@
-# Some history
-## Centralized vs Distributed VCS
+# some history
+## _Centralized_ vs _Distributed_ VCS
+* 別望文生義
+* 分散式 ≡ commit locally
+* (Centralized 例子)
+
+# git setup
+* Everything of git is in the .git directory
+  * git config --glocal user.name "Keng-Yu Lin" 
+  * git config --glocal user.email "kengyu@hpe.com" 
+
+# git basics
+
+
+# advanced git
+## rebase
