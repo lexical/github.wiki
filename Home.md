@@ -8,6 +8,7 @@
 * Everything of git is in the .git directory (with --global will be in ~/.gitconfig)
   * git config --glocal user.name "Keng-Yu Lin" 
   * git config --glocal user.email "kengyu@hpe.com" 
+* github: ssh key (ssh-keygen)
 
 # git basics
 * git clone
