@@ -12,6 +12,10 @@
 
 # git basics
 * git clone
+* git status
+* git diff
+* git grep
+* git commit -s
 * git remote add <NAME> <URL>
   * git remote add upstream git://kernel.ubuntu.com/hwe/fwts.git
   * git push upstream master
