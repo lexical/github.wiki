@@ -27,3 +27,6 @@
 
 ## as a pull request
 * https://lkml.org/lkml/2016/5/3/752
+
+# github
+* https://help.github.com/articles/using-pull-requests/
