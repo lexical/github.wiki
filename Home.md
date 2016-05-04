@@ -19,3 +19,9 @@
 # advanced git
 ## rebase
 ## resolving conflicts
+
+# Pull request vs git-email
+## as a mail
+* https://lkml.org/lkml/2016/5/3/737
+## as a pull request
+* https://lkml.org/lkml/2016/5/3/752
