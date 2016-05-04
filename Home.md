@@ -18,3 +18,4 @@
 
 # advanced git
 ## rebase
+## resolving conflicts
