@@ -5,7 +5,7 @@
 * (Centralized 例子)
 
 # git setup
-* Everything of git is in the .git directory
+* Everything of git is in the .git directory (with --global will be in ~/.gitconfig)
   * git config --glocal user.name "Keng-Yu Lin" 
   * git config --glocal user.email "kengyu@hpe.com" 
 
