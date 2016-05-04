@@ -10,7 +10,11 @@
   * git config --glocal user.email "kengyu@hpe.com" 
 
 # git basics
-
+* git clone
+* git remote add <NAME> <URL>
+  * git remote add upstream git://kernel.ubuntu.com/hwe/fwts.git
+  * git push upstream master
+  * git push origin master
 
 # advanced git
 ## rebase
